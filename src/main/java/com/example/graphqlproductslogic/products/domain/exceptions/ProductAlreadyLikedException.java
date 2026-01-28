@@ -1,0 +1,7 @@
+package com.example.graphqlproductslogic.products.domain.exceptions;
+
+public class ProductAlreadyLikedException extends RuntimeException {
+    public ProductAlreadyLikedException(Long userId, Long productId) {
+        super(String.format("User %d already liked product %d", userId, productId));
+    }
+}
